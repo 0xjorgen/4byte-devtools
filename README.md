@@ -4,7 +4,8 @@ A Chrome DevTools extension that decodes EVM calldata in JSON-RPC network reques
 
 When browsing dapps, this extension captures `eth_call`, `eth_sendTransaction`, and `eth_estimateGas` requests and automatically resolves the 4-byte function selector to its human-readable signature.
 
-![screenshot](screenshot.png)
+<img width="4372" height="1914" alt="Screenshot 2026-03-11 at 08 16 14 UTC@2x" src="https://github.com/user-attachments/assets/f0e9ed71-fa81-4275-810b-33ea8d24fb9d" />
+
 
 ## Install
 
